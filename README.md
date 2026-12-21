@@ -21,6 +21,7 @@ My Website is a simple and responsive website created as part of my web developm
 - About page with a table
 - Contact form with JavaScript confirmation
 - Website image with alternative text
+- Website deployment update
 
 ## How to Run
 Open the index.html file in any web browser.
